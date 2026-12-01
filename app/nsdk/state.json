@@ -363,69 +363,69 @@
     "at": "2026-11-30T07:56:52.238Z"
   },
   "v41": {
-    "lastCheckedAt": "2026-11-28T04:05:38.875Z",
-    "lastNotifiedSignalMonth": "2026-10",
+    "lastCheckedAt": "2026-12-01T11:04:41.250Z",
+    "lastNotifiedSignalMonth": "2026-11",
     "lastSignal": {
-      "signalMonth": "2026-10",
-      "state": "strong",
-      "stateLabel": "强势",
-      "close": 690.49,
-      "sma10": 677.33,
-      "momentum12Percent": 10.27,
-      "annualizedVolatilityPercent": 23.19,
-      "trendPositive": true,
+      "signalMonth": "2026-11",
+      "state": "transition",
+      "stateLabel": "过渡",
+      "close": 658.15,
+      "sma10": 681.17,
+      "momentum12Percent": 6.78,
+      "annualizedVolatilityPercent": 16.93,
+      "trendPositive": false,
       "momentumPositive": true,
       "highVolatility": false,
       "volatilityThresholdPercent": 35
     },
     "lastTargets": {
-      "nasdaq": 70,
+      "nasdaq": 55,
       "gold": 15,
-      "bond": 15
+      "bond": 30
     },
     "lastPortfolio": {
       "amounts": {
-        "nasdaq": 75531.58,
-        "gold": 55580.74,
-        "bond": 0,
-        "other": 24486.24
+        "nasdaq": 86378.82,
+        "gold": 56243.6,
+        "bond": 15041.35,
+        "other": 0
       },
-      "investableTotalCny": 155598.56,
-      "excludedEmergencyCashCny": 36000,
-      "totalAssetsCny": 191598.56
+      "investableTotalCny": 157663.77,
+      "excludedEmergencyCashCny": 21104.39,
+      "totalAssetsCny": 178768.16
     },
     "lastPlan": {
       "rebalanceRequired": true,
-      "reason": "drift_over_threshold",
-      "projectedTotalCny": 159598.56,
+      "reason": "state_changed",
+      "projectedTotalCny": 161663.77,
       "currentPercents": {
-        "nasdaq": 48.54,
-        "gold": 35.72,
-        "bond": 0,
-        "other": 15.74
+        "nasdaq": 54.79,
+        "gold": 35.67,
+        "bond": 9.54,
+        "other": 0
       },
       "driftPercent": {
-        "nasdaq": -21.46,
-        "gold": 20.72,
-        "bond": -15,
-        "other": 15.74
+        "nasdaq": -0.21,
+        "gold": 20.67,
+        "bond": -20.46,
+        "other": 0
       },
       "actions": {
-        "nasdaq": 36187.41,
-        "gold": -31640.96,
-        "bond": 23939.78,
-        "other": -24486.24
+        "nasdaq": 2536.25,
+        "gold": -31994.03,
+        "bond": 33457.78,
+        "other": 0
       },
       "monthlyCashflowAllocation": {
-        "nasdaq": 4000,
+        "nasdaq": 0,
         "gold": 0,
-        "bond": 0
+        "bond": 4000
       }
     },
     "lastProvider": "tiingo-adjusted",
     "lastMessage": {
-      "title": "v4.1月末：强势",
-      "body": "信号月份：2026-10（数据源：tiingo-adjusted，QQQ 月度复权价）\n\n趋势：收盘 690.49 > SMA10 677.33；12月动量 +10.27%\n\n6月年化波动率：23.19%（阈值 35.00%）\n\n目标仓位：纳指 70% / 黄金 15% / 债券 15%\n\n策略内资产：¥155,599；独立应急金：¥36,000；本月新增：¥4,000\n\n本月新增现金分配建议：纳斯达克（优先 513100） ¥4,000\n\n处理原因：至少一类资产偏离目标超过 3 个百分点，需要再平衡\n\n卖出/转出 策略外股票/现金：¥24,486\n\n买入/转入 纳斯达克（优先 513100）：¥36,187\n\n卖出/转出 黄金基金：¥31,641\n\n买入/转入 海富通中证短融ETF（511360）：¥23,940\n\n执行时间：信号确认后的下一个中国可交易日；金额按当日成交价允许有少量误差。"
+      "title": "v4.1月末：过渡",
+      "body": "信号月份：2026-11（数据源：tiingo-adjusted，QQQ 月度复权价）\n\n趋势：收盘 658.15 ≤ SMA10 681.17；12月动量 +6.78%\n\n6月年化波动率：16.93%（阈值 35.00%）\n\n目标仓位：纳指 55% / 黄金 15% / 债券 30%\n\n策略内资产：¥157,664；独立应急金：¥21,104；本月新增：¥4,000\n\n本月新增现金分配建议：易方达中债新综指(LOF)A（161119） ¥4,000\n\n处理原因：市场状态或高波动保护发生变化，需要整体调仓\n\n买入/转入 纳斯达克（优先 513100）：¥2,536\n\n卖出/转出 黄金基金：¥31,994\n\n买入/转入 易方达中债新综指(LOF)A（161119）：¥33,458\n\n执行时间：信号确认后的下一个中国可交易日；金额按当日成交价允许有少量误差。"
     }
   },
   "v41Daily": {
