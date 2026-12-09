@@ -1,8 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T10:48:09.936Z",
+  "generatedAt": "2026-12-09T11:03:05.096Z",
   "stale": false,
-  "warnings": [],
+  "warnings": [
+    "持仓价格 4 项沿用旧值"
+  ],
   "sources": {
     "signal": "tiingo-adjusted",
     "benchmark": "fred",
@@ -37,98 +39,98 @@
     "provider": "fred",
     "code": "NDX",
     "name": "纳斯达克100（NDX）",
-    "price": 26454.18,
-    "pct": -1.64,
-    "priceDay": "2026-12-07",
+    "price": 26691.38,
+    "pct": 0.9,
+    "priceDay": "2026-12-08",
     "high1y": 31224.69,
     "high1yDay": "2026-10-06",
-    "drawdownPct": 15.28,
+    "drawdownPct": 14.52,
     "warnings": []
   },
   "holdings": [
     {
       "id": "513100",
       "code": "513100",
-      "lastPrice": 2.129,
-      "lastPriceAt": "2026-12-08T10:47:56.845Z",
-      "lastPriceError": ""
+      "lastPrice": 2.104,
+      "lastPriceAt": "2026-12-09T11:02:33.324Z",
+      "lastPriceError": "无法获取最新价：同纳指ETF"
     },
     {
       "id": "asset-1780228838359",
       "code": "159941",
-      "lastPrice": 1.569,
-      "lastPriceAt": "2026-12-08T10:47:57.804Z",
-      "lastPriceError": ""
+      "lastPrice": 1.552,
+      "lastPriceAt": "2026-12-09T11:02:33.822Z",
+      "lastPriceError": "无法获取最新价：同纳指ETF"
     },
     {
       "id": "asset-1780228876679",
       "code": "270042",
-      "lastPrice": 7.3379,
-      "lastPriceAt": "2026-12-08T10:47:59.509Z",
+      "lastPrice": 7.2203,
+      "lastPriceAt": "2026-12-09T11:02:55.009Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780228945307",
       "code": "018043",
-      "lastPrice": 1.8449,
-      "lastPriceAt": "2026-12-08T10:48:00.015Z",
+      "lastPrice": 1.832,
+      "lastPriceAt": "2026-12-09T11:02:55.597Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229579903",
       "code": "000834",
-      "lastPrice": 5.62,
-      "lastPriceAt": "2026-12-08T10:48:00.472Z",
+      "lastPrice": 5.5273,
+      "lastPriceAt": "2026-12-09T11:02:55.982Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229660445",
       "code": "019172",
-      "lastPrice": 1.5917,
-      "lastPriceAt": "2026-12-08T10:48:00.889Z",
+      "lastPrice": 1.5684,
+      "lastPriceAt": "2026-12-09T11:02:56.357Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229683998",
       "code": "016452",
-      "lastPrice": 2.0748,
-      "lastPriceAt": "2026-12-08T10:48:02.143Z",
+      "lastPrice": 2.0433,
+      "lastPriceAt": "2026-12-09T11:02:56.742Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229749526",
       "code": "017436",
-      "lastPrice": 1.8834,
-      "lastPriceAt": "2026-12-08T10:48:02.573Z",
+      "lastPrice": 1.8859,
+      "lastPriceAt": "2026-12-09T11:02:57.528Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229832187",
       "code": "110020",
-      "lastPrice": 1.6576,
-      "lastPriceAt": "2026-12-08T10:48:03.005Z",
+      "lastPrice": 1.6657,
+      "lastPriceAt": "2026-12-09T11:02:57.916Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780230265572",
       "code": "000217",
-      "lastPrice": 2.7093,
-      "lastPriceAt": "2026-12-08T10:48:03.454Z",
+      "lastPrice": 2.7257,
+      "lastPriceAt": "2026-12-09T11:02:58.423Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780230333146",
       "code": "009505",
-      "lastPrice": 1.6874,
-      "lastPriceAt": "2026-12-08T10:48:03.919Z",
+      "lastPrice": 1.6974,
+      "lastPriceAt": "2026-12-09T11:02:58.796Z",
       "lastPriceError": ""
     },
     {
       "id": "161119",
       "code": "161119",
-      "lastPrice": 1.827,
-      "lastPriceAt": "2026-12-08T10:48:06.190Z",
-      "lastPriceError": ""
+      "lastPrice": 1.814,
+      "lastPriceAt": "2026-11-26T09:07:59.922Z",
+      "lastPriceError": "无法获取最新价：易方达中债新综指(LOF)A"
     },
     {
       "id": "asset-1780230365832",
@@ -154,9 +156,9 @@
     {
       "id": "asset-1783591158652",
       "code": "513050",
-      "lastPrice": 0.874,
-      "lastPriceAt": "2026-12-08T10:48:07.104Z",
-      "lastPriceError": ""
+      "lastPrice": 0.858,
+      "lastPriceAt": "2026-11-26T09:08:00.163Z",
+      "lastPriceError": "无法获取最新价：中概互联"
     }
   ]
 }
