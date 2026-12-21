@@ -1,8 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T05:17:50.130Z",
+  "generatedAt": "2026-12-21T06:12:56.836Z",
   "stale": false,
-  "warnings": [],
+  "warnings": [
+    "持仓价格 2 项沿用旧值"
+  ],
   "sources": {
     "signal": "tiingo-adjusted",
     "benchmark": "fred",
@@ -49,86 +51,86 @@
     {
       "id": "513100",
       "code": "513100",
-      "lastPrice": 2.2,
-      "lastPriceAt": "2026-12-21T05:17:33.700Z",
+      "lastPrice": 2.205,
+      "lastPriceAt": "2026-12-21T06:12:42.353Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780228838359",
       "code": "159941",
-      "lastPrice": 1.626,
-      "lastPriceAt": "2026-12-21T05:17:34.830Z",
+      "lastPrice": 1.627,
+      "lastPriceAt": "2026-12-21T06:12:42.860Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780228876679",
       "code": "270042",
       "lastPrice": 7.4782,
-      "lastPriceAt": "2026-12-21T05:17:38.090Z",
+      "lastPriceAt": "2026-12-21T06:12:45.054Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780228945307",
       "code": "018043",
       "lastPrice": 1.8786,
-      "lastPriceAt": "2026-12-21T05:17:39.338Z",
+      "lastPriceAt": "2026-12-21T06:12:47.242Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229579903",
       "code": "000834",
       "lastPrice": 5.7189,
-      "lastPriceAt": "2026-12-21T05:17:39.870Z",
+      "lastPriceAt": "2026-12-21T06:12:47.705Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229660445",
       "code": "019172",
       "lastPrice": 1.6191,
-      "lastPriceAt": "2026-12-21T05:17:40.402Z",
+      "lastPriceAt": "2026-12-21T06:12:48.174Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229683998",
       "code": "016452",
       "lastPrice": 2.1138,
-      "lastPriceAt": "2026-12-21T05:17:41.069Z",
+      "lastPriceAt": "2026-12-21T06:12:48.684Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229749526",
       "code": "017436",
-      "lastPrice": 2.0234,
-      "lastPriceAt": "2026-12-21T05:17:41.606Z",
+      "lastPrice": 2.0515,
+      "lastPriceAt": "2026-12-21T06:12:49.694Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229832187",
       "code": "110020",
       "lastPrice": 1.6574,
-      "lastPriceAt": "2026-12-21T05:17:42.142Z",
+      "lastPriceAt": "2026-12-21T06:12:50.172Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780230265572",
       "code": "000217",
       "lastPrice": 2.6594,
-      "lastPriceAt": "2026-12-21T05:17:42.666Z",
+      "lastPriceAt": "2026-12-21T06:12:50.671Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780230333146",
       "code": "009505",
       "lastPrice": 1.6561,
-      "lastPriceAt": "2026-12-21T05:17:43.200Z",
+      "lastPriceAt": "2026-12-21T06:12:51.137Z",
       "lastPriceError": ""
     },
     {
       "id": "161119",
       "code": "161119",
-      "lastPrice": 1.832,
-      "lastPriceAt": "2026-12-21T05:17:45.937Z",
-      "lastPriceError": ""
+      "lastPrice": 1.814,
+      "lastPriceAt": "2026-11-26T09:07:59.922Z",
+      "lastPriceError": "无法获取最新价：易方达中债新综指(LOF)A"
     },
     {
       "id": "asset-1780230365832",
@@ -154,9 +156,9 @@
     {
       "id": "asset-1783591158652",
       "code": "513050",
-      "lastPrice": 0.878,
-      "lastPriceAt": "2026-12-21T05:17:47.002Z",
-      "lastPriceError": ""
+      "lastPrice": 0.858,
+      "lastPriceAt": "2026-11-26T09:08:00.163Z",
+      "lastPriceError": "无法获取最新价：中概互联"
     }
   ]
 }
