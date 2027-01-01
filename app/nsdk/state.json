@@ -403,16 +403,16 @@
     "at": "2026-12-31T06:01:03.003Z"
   },
   "v41": {
-    "lastCheckedAt": "2026-12-31T02:55:40.821Z",
-    "lastNotifiedSignalMonth": "2026-11",
+    "lastCheckedAt": "2027-01-01T03:00:49.632Z",
+    "lastNotifiedSignalMonth": "2026-12",
     "lastSignal": {
-      "signalMonth": "2026-11",
+      "signalMonth": "2026-12",
       "state": "transition",
       "stateLabel": "过渡",
-      "close": 658.15,
-      "sma10": 681.17,
-      "momentum12Percent": 6.78,
-      "annualizedVolatilityPercent": 16.93,
+      "close": 662.52,
+      "sma10": 685.82,
+      "momentum12Percent": 8.4,
+      "annualizedVolatilityPercent": 17.21,
       "trendPositive": false,
       "momentumPositive": true,
       "highVolatility": false,
@@ -425,35 +425,35 @@
     },
     "lastPortfolio": {
       "amounts": {
-        "nasdaq": 86378.82,
-        "gold": 56243.6,
-        "bond": 15041.35,
+        "nasdaq": 87329.58,
+        "gold": 54992.25,
+        "bond": 15190.19,
         "other": 0
       },
-      "investableTotalCny": 157663.77,
-      "excludedEmergencyCashCny": 21104.39,
-      "totalAssetsCny": 178768.16
+      "investableTotalCny": 157512.02,
+      "excludedEmergencyCashCny": 20920.39,
+      "totalAssetsCny": 178432.41
     },
     "lastPlan": {
       "rebalanceRequired": true,
-      "reason": "state_changed",
-      "projectedTotalCny": 161663.77,
+      "reason": "drift_over_threshold",
+      "projectedTotalCny": 161512.02,
       "currentPercents": {
-        "nasdaq": 54.79,
-        "gold": 35.67,
-        "bond": 9.54,
+        "nasdaq": 55.44,
+        "gold": 34.91,
+        "bond": 9.64,
         "other": 0
       },
       "driftPercent": {
-        "nasdaq": -0.21,
-        "gold": 20.67,
-        "bond": -20.46,
+        "nasdaq": 0.44,
+        "gold": 19.91,
+        "bond": -20.36,
         "other": 0
       },
       "actions": {
-        "nasdaq": 2536.25,
-        "gold": -31994.03,
-        "bond": 33457.78,
+        "nasdaq": 1502.03,
+        "gold": -30765.45,
+        "bond": 33263.42,
         "other": 0
       },
       "monthlyCashflowAllocation": {
@@ -465,7 +465,7 @@
     "lastProvider": "tiingo-adjusted",
     "lastMessage": {
       "title": "v4.1月末：过渡",
-      "body": "信号月份：2026-11（数据源：tiingo-adjusted，QQQ 月度复权价）\n\n趋势：收盘 658.15 ≤ SMA10 681.17；12月动量 +6.78%\n\n6月年化波动率：16.93%（阈值 35.00%）\n\n目标仓位：纳指 55% / 黄金 15% / 债券 30%\n\n策略内资产：¥157,664；独立应急金：¥21,104；本月新增：¥4,000\n\n本月新增现金分配建议：易方达中债新综指(LOF)A（161119） ¥4,000\n\n处理原因：市场状态或高波动保护发生变化，需要整体调仓\n\n买入/转入 纳斯达克（优先 513100）：¥2,536\n\n卖出/转出 黄金基金：¥31,994\n\n买入/转入 易方达中债新综指(LOF)A（161119）：¥33,458\n\n执行时间：信号确认后的下一个中国可交易日；金额按当日成交价允许有少量误差。"
+      "body": "信号月份：2026-12（数据源：tiingo-adjusted，QQQ 月度复权价）\n\n趋势：收盘 662.52 ≤ SMA10 685.82；12月动量 +8.40%\n\n6月年化波动率：17.21%（阈值 35.00%）\n\n目标仓位：纳指 55% / 黄金 15% / 债券 30%\n\n策略内资产：¥157,512；独立应急金：¥20,920；本月新增：¥4,000\n\n本月新增现金分配建议：易方达中债新综指(LOF)A（161119） ¥4,000\n\n处理原因：至少一类资产偏离目标超过 3 个百分点，需要再平衡\n\n买入/转入 纳斯达克（优先 513100）：¥1,502\n\n卖出/转出 黄金基金：¥30,765\n\n买入/转入 易方达中债新综指(LOF)A（161119）：¥33,263\n\n执行时间：信号确认后的下一个中国可交易日；金额按当日成交价允许有少量误差。"
     }
   },
   "v41Daily": {
