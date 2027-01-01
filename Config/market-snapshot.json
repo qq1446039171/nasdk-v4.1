@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T03:00:49.632Z",
+  "generatedAt": "2027-01-01T06:34:24.121Z",
   "stale": false,
   "warnings": [],
   "sources": {
@@ -38,12 +38,12 @@
     "provider": "fred",
     "code": "NDX",
     "name": "纳斯达克100（NDX）",
-    "price": 27555.18,
-    "pct": -0.72,
-    "priceDay": "2026-12-30",
+    "price": 27264.36,
+    "pct": -1.06,
+    "priceDay": "2026-12-31",
     "high1y": 31224.69,
     "high1yDay": "2026-10-06",
-    "drawdownPct": 11.75,
+    "drawdownPct": 12.68,
     "warnings": []
   },
   "holdings": [
@@ -51,84 +51,84 @@
       "id": "513100",
       "code": "513100",
       "lastPrice": 2.181,
-      "lastPriceAt": "2027-01-01T03:00:36.536Z",
+      "lastPriceAt": "2027-01-01T06:34:09.873Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780228838359",
       "code": "159941",
       "lastPrice": 1.62,
-      "lastPriceAt": "2027-01-01T03:00:37.106Z",
+      "lastPriceAt": "2027-01-01T06:34:10.396Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780228876679",
       "code": "270042",
       "lastPrice": 7.5062,
-      "lastPriceAt": "2027-01-01T03:00:40.343Z",
+      "lastPriceAt": "2027-01-01T06:34:11.512Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780228945307",
       "code": "018043",
       "lastPrice": 1.8895,
-      "lastPriceAt": "2027-01-01T03:00:41.579Z",
+      "lastPriceAt": "2027-01-01T06:34:12.014Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229579903",
       "code": "000834",
       "lastPrice": 5.7444,
-      "lastPriceAt": "2027-01-01T03:00:42.096Z",
+      "lastPriceAt": "2027-01-01T06:34:12.489Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229660445",
       "code": "019172",
       "lastPrice": 1.6257,
-      "lastPriceAt": "2027-01-01T03:00:42.619Z",
+      "lastPriceAt": "2027-01-01T06:34:12.955Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229683998",
       "code": "016452",
       "lastPrice": 2.1216,
-      "lastPriceAt": "2027-01-01T03:00:43.132Z",
+      "lastPriceAt": "2027-01-01T06:34:13.421Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229749526",
       "code": "017436",
       "lastPrice": 1.9833,
-      "lastPriceAt": "2027-01-01T03:00:43.652Z",
+      "lastPriceAt": "2027-01-01T06:34:13.951Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780229832187",
       "code": "110020",
       "lastPrice": 1.6563,
-      "lastPriceAt": "2027-01-01T03:00:44.175Z",
+      "lastPriceAt": "2027-01-01T06:34:14.419Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780230265572",
       "code": "000217",
       "lastPrice": 2.5742,
-      "lastPriceAt": "2027-01-01T03:00:44.700Z",
+      "lastPriceAt": "2027-01-01T06:34:18.122Z",
       "lastPriceError": ""
     },
     {
       "id": "asset-1780230333146",
       "code": "009505",
       "lastPrice": 1.6051,
-      "lastPriceAt": "2027-01-01T03:00:45.232Z",
+      "lastPriceAt": "2027-01-01T06:34:18.627Z",
       "lastPriceError": ""
     },
     {
       "id": "161119",
       "code": "161119",
       "lastPrice": 1.837,
-      "lastPriceAt": "2027-01-01T03:00:47.136Z",
+      "lastPriceAt": "2027-01-01T06:34:20.336Z",
       "lastPriceError": ""
     },
     {
@@ -156,7 +156,7 @@
       "id": "asset-1783591158652",
       "code": "513050",
       "lastPrice": 0.864,
-      "lastPriceAt": "2027-01-01T03:00:47.703Z",
+      "lastPriceAt": "2027-01-01T06:34:20.858Z",
       "lastPriceError": ""
     }
   ]
